@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "versionCode": 10000,
-  "notes": "Первый релиз: обновление приложения прямо из приложения.",
-  "pub_date": "2026-10-11T18:40:48Z",
+  "version": "1.1.0",
+  "versionCode": 10100,
+  "notes": "Обновили главный экран, анимации VPN и оформление системной навигации. В списке локаций появились избранные серверы. Пинг пересчитывается при смене сети.",
+  "pub_date": "2026-12-04T11:24:01Z",
   "apk": {
-    "url": "https://veyl.fun/updates/android/1.0.0/Veyl-1.0.0.apk",
-    "sha256": "77f9fc04f451570248493facfec85fc2bbaa58f43d35a8c17c9104eb6aaacf29"
+    "url": "https://veyl.fun/updates/android/1.1.0/Veyl-1.1.0.apk",
+    "sha256": "4e30b4d68e13cdd3b89ca624b0b0d7dbe61e1dbab978443513caa0aa1bb7feb3"
   },
   "critical_floor": ""
 }
