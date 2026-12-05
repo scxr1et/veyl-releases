@@ -1,0 +1,15 @@
+{
+  "version": "0.1.8",
+  "notes": "Сборка для Mac с Apple Silicon подписана и прошла нотаризацию Apple.",
+  "pub_date": "2026-12-05T10:21:31Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://veyl.fun/updates/0.1.8/Veyl.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWENIMXJ3ODYvajRlWENlWEpKRk9Ld3BIWlZNbnhhYlcvRmZJT1pnb21BNzEwenpuTWNDOWpOdVBLL3B5ZTM3SG1nNElURkhidlZlQ2RGZTc4U3NqVkdwNnU3TjFPb3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY2MDgxCWZpbGU6VmV5bC5hcHAudGFyLmd6CkN4Yk93Vld6aUx3OEtPbUcyTGEwQWlKY3VkemYwand4V0hPclQwNHdld0pPekR0R3dPdXh0NGZwalFYWmtQSXNnT0J3QmFnTnBNYnFseGp3YjVzM0NBPT0K"
+    }
+  },
+  "manual_download": {
+    "macos": "https://veyl.fun/updates/0.1.8/Veyl_0.1.8_aarch64.dmg",
+    "windows": "https://veyl.fun/updates/0.1.7/Veyl_0.1.7_x64-setup.exe"
+  }
+}
