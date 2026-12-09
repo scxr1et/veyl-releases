@@ -6,10 +6,14 @@
     "darwin-aarch64": {
       "url": "https://veyl.fun/updates/0.1.9/Veyl.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWENIMXJ3ODYvajhKTlJ3WWNpSE5tK05mUXk1cFhaUjVwR0ExN2o0WVBiNFhCMWlaOVI4eWNpVkZiSjY2a3c1cXdDOTFkUGRjcXU1K0FxRTVQSHhVbXN4czJNc1c4MVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExMDA2CWZpbGU6VmV5bC5hcHAudGFyLmd6CnVCNk1hNE1zdFlodzV6YUtYeE5oSll6b0VsdGlMN2JmMlZHbVNQYUdhUWZVQk05blozcnN0aXBDck91MzBuR2FKdFdFcDJyMXRqeGxJaEY1SzJTU0RBPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://veyl.fun/updates/0.1.9/Veyl_0.1.9_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWENIMXJ3ODYvaitOd2s4MWNSajUrT0JIakRIQ1YwVDZvTjk3Tjh6b0t1WXd1eUFsSUNxOG9RM3FiOHJMcFdQYUpiVXJ4aGJjaTdCdUs5VkkzMDlHRWMrdDNqZUJKeUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU4NjYzCWZpbGU6VmV5bF8wLjEuOV94NjQtc2V0dXAuZXhlCmNjWWRZL2dFd2J5THJwWmVwNXAwNGRQWmRlWGh4b0pkSnhMcVZ4MzI0cUZJaWg3dTBYRGxnQVE3d1NQWHpwZkVKeGJhVy9aNU5QeUkzQklSUTVnSkJRPT0K"
     }
   },
   "manual_download": {
     "macos": "https://veyl.fun/updates/0.1.9/Veyl_0.1.9_aarch64.dmg",
-    "windows": "https://veyl.fun/updates/0.1.7/Veyl_0.1.7_x64-setup.exe"
+    "windows": "https://veyl.fun/updates/0.1.9/Veyl_0.1.9_x64-setup.exe"
   }
 }
