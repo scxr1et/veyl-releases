@@ -1,0 +1,15 @@
+{
+  "version": "0.1.9",
+  "notes": "Улучшили стабильность подключения на Mac. Статус защиты подтверждается по трафику, даже когда внешний IP недоступен. Уведомления о подключении теперь под блоком «Трафик».",
+  "pub_date": "2026-12-09T10:11:12Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://veyl.fun/updates/0.1.9/Veyl.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWENIMXJ3ODYvajhKTlJ3WWNpSE5tK05mUXk1cFhaUjVwR0ExN2o0WVBiNFhCMWlaOVI4eWNpVkZiSjY2a3c1cXdDOTFkUGRjcXU1K0FxRTVQSHhVbXN4czJNc1c4MVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExMDA2CWZpbGU6VmV5bC5hcHAudGFyLmd6CnVCNk1hNE1zdFlodzV6YUtYeE5oSll6b0VsdGlMN2JmMlZHbVNQYUdhUWZVQk05blozcnN0aXBDck91MzBuR2FKdFdFcDJyMXRqeGxJaEY1SzJTU0RBPT0K"
+    }
+  },
+  "manual_download": {
+    "macos": "https://veyl.fun/updates/0.1.9/Veyl_0.1.9_aarch64.dmg",
+    "windows": "https://veyl.fun/updates/0.1.7/Veyl_0.1.7_x64-setup.exe"
+  }
+}
