@@ -1,0 +1,11 @@
+{
+  "version": "1.1.1",
+  "versionCode": 10101,
+  "notes": "fix(android): show the active VPN endpoint latency",
+  "pub_date": "2026-12-10T22:35:54Z",
+  "apk": {
+    "url": "https://veyl.fun/updates/android/1.1.1/Veyl-1.1.1.apk",
+    "sha256": "9c358ce6b135dbbe21c8cabb99439bbfca333d717aa2f2e74ec98acd951f3069"
+  },
+  "critical_floor": ""
+}
